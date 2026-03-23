@@ -1,0 +1,36 @@
+
+h1{
+	font-family: spicy rice;
+	/*this is only going to work with the absolute link that was referenced earlier*/
+}
+
+a {
+	font-family: spicy rice;
+}
+
+.topnav {
+	overflow: hidden;
+	background-color: #0000ff;
+	position: -webkit-sticky;
+	position: sticky;
+	top: 0
+}
+
+.topnav a {
+	float: left;
+	color: #f2f2f2;
+	text-align: center;
+	padding: 14px 16px;
+	text-decoration: none;
+	font-size: 18px;
+}
+
+.topnav a:hover{
+	background-color: #5555ff;
+	color: black;
+}
+
+.topnav a.active{
+	background-color: #5555ff;
+	color: black;
+}

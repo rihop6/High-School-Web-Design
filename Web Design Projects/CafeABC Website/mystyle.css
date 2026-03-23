@@ -1,0 +1,291 @@
+body
+{
+  margin: 0;
+  background-color: #503018;
+  background-position: top;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.indexbod
+{
+  background-image: url("home background.jpg");
+  background-size: 80vw;
+}
+
+.contactbod
+{
+  background-image: url("contact background.jpg");
+}
+
+.menubod
+{
+
+}
+
+.tinted
+{
+  background-color: black;
+  opacity: 0.0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  transition: opacity 1s ease;
+}
+
+.pagesweep
+{
+  background-color: #fff0bd;
+  opacity: 0.0;
+  position: absolute;
+  top: 0;
+  z-index: 3;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+}
+
+.pagesweep.left
+{
+  left: -100%;
+}
+
+.pagesweep.right
+{
+  right: -100%;
+}
+
+.pagesweep.center
+{
+  top: 0;
+  left: 0;
+  right: 0;
+  transition: top 1s ease;
+}
+
+.nextpageright
+{
+  position: absolute;
+  right: -450px;
+  z-index: 2;
+  height: 100%;
+  overflow: hidden;
+  transition: right 2s ease, opacity 1s ease;
+}
+
+.nextpageright p
+{
+  position: absolute;
+  top: 52%;
+  left: 300px;
+  font-family: helvetica;
+  font-size: 35px;
+  z-index: 3;
+  opacity: 0.0;
+  transition: opacity 3s ease;
+}
+
+.nextpageright:hover
+{
+  cursor: pointer;
+}
+
+.nextpageleft
+{
+  position: absolute;
+  left: -450px;
+  z-index: 2;
+  height: 100%;
+  overflow: hidden;
+  transition: left 2s ease, opacity 1s ease;
+}
+
+.nextpageleft p
+{
+  position: absolute;
+  top: 52%;
+  right: 300px;
+  font-family: helvetica;
+  font-size: 35px;
+  z-index: 3;
+  opacity: 0.0;
+  transition: opacity 3s ease;
+}
+
+.nextpageleft:hover
+{
+  cursor: pointer;
+}
+
+.beans
+{
+  position: absolute;
+  right: 40px;
+  z-index: 0;
+  height: 100%;
+  transition: right 2s ease;
+}
+
+.logo
+{
+  position: absolute;
+  top: 30px;
+  left: 220px;
+  z-index: 1;
+  width: 450px;
+  transition: right 2s ease;
+}
+
+.motto
+{
+  position: absolute;
+  right: 450px;
+  top: 200px;
+  padding-left: 15px;
+  padding-right: 15px;
+  background-color: #fff0bd;
+}
+
+.motto p
+{
+  font-size: 35px;
+  font-family: courier;
+}
+
+.mission
+{
+  position: absolute;
+  left: 280px;
+  top: 100px;
+  width: 35%;
+  height: 50%;
+  background-color: #fff0bd;
+  padding-top: 0px;
+  padding-bottom: 25px;
+  padding-left: 5px;
+  padding-right: 15px;
+}
+
+.mission p
+{
+  font-size: 30px;
+  font-family: courier;
+}
+
+.info
+{
+  position: absolute;
+  left: 280px;
+  bottom: 30px;
+  width: 17%;
+  height: 25%;
+  background-color: #fff0bd;
+  padding-top: 10px;
+  padding-left: 10px;
+}
+
+.info p
+{
+  font-size: 25px;
+  font-family: helvetica;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.opentimes
+{
+  position: absolute;
+  right: 280px;
+  top: 100px;
+  width: 15%;
+  height: 85%;
+  background-color: #fff0bd;
+  padding-top: 10px;
+  padding-left: 10px;
+}
+
+.opentimes h1
+{
+  font-size: 25px;
+  font-family: helvetica;
+  font-style: oblique;
+  margin-top: 30px;
+}
+
+.opentimes p
+{
+  font-size: 25px;
+  font-family: helvetica;
+  margin-top: 0px;
+}
+
+.listItem
+{
+  position: absolute;
+  top: 0;
+  display: inline;
+  transition: top 2s;
+}
+
+.listItem img
+{
+  position: relative;
+  left: 0px;
+  top: 0px;
+}
+
+.background
+{
+  position: relative;
+  top: -12vh;
+}
+
+.backelement
+{
+  position: absolute;
+  z-index: 1;
+}
+
+.backelement .tooltip
+{
+    visibility: hidden;
+    width: 480px;
+    background-color: black;
+    color: #fff;
+    text-align: center;
+    font-size: 20px;
+    padding: 25px;
+    border-radius: 6px;
+    position: absolute;
+    top: 0%;
+    right: -200px;
+    z-index: 1;
+}
+
+.backelement:hover .tooltip
+{
+    visibility: visible;
+}
+
+.moreMenu
+{
+  position: absolute;
+  left: 45vw;
+  top: 170px;
+  z-index: 1;
+  background-color: #fff0bd; /* Green */
+  border: solid #b26e63 4px;
+  border-radius: 14px;
+  color: black;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 26px;
+  font-family: helvetica;
+  cursor: pointer;
+}

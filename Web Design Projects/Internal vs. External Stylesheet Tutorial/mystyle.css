@@ -1,0 +1,21 @@
+#globalbox
+{
+	left: 25%;
+	top: 5%;
+	width: 40%;
+	height: 30%;
+	background-color: #42413f;
+	border: 18px solid #F18805;
+	border-radius:500px;
+	position: absolute;
+	font-size: 75px;
+	color: white;
+}
+
+#link
+{
+  position: absolute;
+  top: 80%;
+  left: 35%;
+  font-size: 50px;
+}

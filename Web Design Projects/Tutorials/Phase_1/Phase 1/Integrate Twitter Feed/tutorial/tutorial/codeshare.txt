@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+	<head>
+  	<title>How To Embed a Twitter Feed</title>
+  </head> 
+  
+  <body>
+  	<img src=https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjchdjDj6PeAhViqoMKHWdAAmgQjRx6BAgBEAU&url=https%3A%2F%2Fslack.com%2Fapps%2FA0F7XDW93-twitter&psig=AOvVaw1nfDQmiMjSabxMJCenklgc&ust=154060936735982"> 	<h1>This is how you integrate a Twitter Feed on a website that you are building. It would make it easier for a person 
+    on your website to check out your social media.</h1>
+    </br></br>
+    <ol type="1">
+    	<li>Go to their publishing site:<a href=" https://publish.twitter.com/"></a></li>
+      <li>Enter what account you want. We are going to use Mr.Moueng's since he's cool.</li>
+      <li>Copy and paste the code as a link in html.</li>
+    </ol>
+  </body>
+  <!-- Isabelle Lopez and Caitlin Creach-->

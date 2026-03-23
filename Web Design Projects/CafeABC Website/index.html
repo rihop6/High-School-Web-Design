@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Home</title>
+	<link rel="stylesheet" type="text/css" href="mystyle.css">
+</head>
+
+<body class="indexbod">
+	<div id="pagesweepcenter" class="pagesweep center">
+	</div>
+
+	<div id="tint" class="tinted">
+	</div>
+
+	<div id="pagesweepleft" class="pagesweep left">
+	</div>
+
+	<div id="pagesweepright" class="pagesweep right">
+	</div>
+
+	<div id="nextpageright" class="nextpageright" onclick="sweep(true, 2)" onmouseover="showNavRight()" onmouseout="hideNavRight()">
+		<p id="menutext"><b>Menu</b></p>
+		<a><img src="nextpage.png" alt="Next Page Button";/></a>
+	</div>
+
+	<div id="nextpageleft" class="nextpageleft" onclick="sweep(false, 1)" onmouseover="showNavLeft()" onmouseout="hideNavLeft()">
+		<p id="contacttext"><b>Contact Us</b></p>
+		<a><img src="nextpage.png" alt="Next Page Button" style="transform: scaleX(-1);"/></a>
+	</div>
+
+	<img class="beans" src="beans.png" alt="beans"/>
+	<img class="beans" src="beans.png" alt="beans" style="left: 40px; right: 0px; transform: scaleX(-1);"/>
+
+	<img class="logo" src="logo.png" alt="logo"/>
+
+	<div class="motto">
+		<p>Back to the BASICS:</br> good PEOPLE,</br> good COFFEE,</br> and good VIBES.</p>
+	</div>
+
+<script src="myscript.js"></script>
+</body>
+
+</html>

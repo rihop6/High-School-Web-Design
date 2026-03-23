@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Highlights</title>
+	
+	<link rel="stylesheet" type="text/css" href="mystyle.css">
+</head>
+
+<body>
+<div>
+
+	<!-- Navigation Bar -->
+	<div onmouseover="revealNav()" onmouseout="hideNav()" class="topbar">
+		<div id="links">
+		
+			<a href="index.html">About</a>
+			<a href="page2.html" style="margin-left:10%; margin-right:10%;">Stats</a>
+			<a class="active" href="page3.html">Highlights</a>
+			
+		</div>
+		
+		<div class="arrow"><img src="downarrow.png" alt="arrow" width="80px" height="10px"/></div>
+	</div>
+	
+	<!-- Main Title -->
+	<div class="bigtitle" style="top:-20px; left:5%;">
+		<h1>H<br>I<br>G<br>H</h1>
+	</div>
+	
+	<!-- Second part of Main Title -->
+	<div class="bigtitle" style="top:15px; font-size:68px; left:90%;">
+		<h1>L<br>I<br>G<br>H<br>T<br>S</h1>
+	</div>
+	
+	<!-- Box that holds all the highlights -->
+	<div class="boxmiddle" style="left:12%; right:10%; top:15%; width:75%; height: 82%;">
+		<iframe class="boxcontent" width="560" height="315" style="top:4%;" src="https://www.youtube.com/embed/p9XnDkyB99I" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+		<iframe class="boxcontent" width="560" height="315" style="top:4%; left:59%;" src="https://www.youtube.com/embed/99CvNLSNWjE" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+		<iframe class="boxcontent" width="560" height="315" style="top:52%;" src="https://www.youtube.com/embed/fyiDRy3QOgw" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+		<iframe class="boxcontent" width="560" height="315" style="top:52%; left:59%;" src="https://www.youtube.com/embed/Iq_DiajqSn4" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+	</div>
+	
+	<!-- Decorative clickable junkrat that jumps to the top of the div when clicked -->
+	<div>
+		<img src="junkjumper.png" alt="Junk Jumper" style="" id="junkjumper" onclick="junkJump()"/>
+		<img src="concactivate.png" alt="Concussion Mine Exploding" id="junkjumpermine"/>
+	</div>
+	
+</div>
+
+<!-- Scripts Section:
+variable junkJumped is initially set to false; this is used to determine the position of the decorative image
+
+revealNav reveals the navigation options on hover
+hideNav hides the navigation options on unhover
+
+junkJump will toggle the position of the decorative image on click
+ -->
+<script>
+	var junkJumped = false;
+	
+	function revealNav()
+	{
+		document.getElementById("links").style.top = "0px";
+	}
+	
+	function hideNav()
+	{
+		document.getElementById("links").style.top = "-100px";
+	}
+	
+	function junkJump()
+	{
+		if(!junkJumped)
+		{
+			document.getElementById("junkjumper").style.top = "-7%";
+			document.getElementById("junkjumpermine").style.opacity = "1";
+			junkJumped = true;
+		}
+		else
+		{
+			document.getElementById("junkjumper").style.top = "76%";
+			document.getElementById("junkjumpermine").style.opacity = "0";
+			junkJumped = false;
+		}
+	}
+</script>
+</body>
+
+</html>

@@ -1,0 +1,314 @@
+@font-face 
+{
+    font-family: owfont;
+    src: url(OWFont.ttf);
+	font-weight: normal;
+}
+
+@font-face 
+{
+    font-family: owfontit;
+    src: url(OWFontIt.ttf);
+    font-weight: italic;
+}
+
+body
+{
+	margin: 0;
+	font-family: Arial, Helvetic, sans-serif;
+	background-image: url("Junkrat2.jpg");
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.topbar
+{
+	width: 100%;
+	display: block;
+	background-color: #F18805;
+	text-align: center;
+	overflow: hidden;
+	animation-name: navbarup;
+	animation-duration: 1s;
+	animation-iteration-count: 1;
+	animation-fill-mode: initial;
+}
+
+#links
+{
+	margin: auto;
+	margin-top: 10px;
+	height: 100px;
+	padding-top: 20px;
+	left: 27%;
+	right: 25%;
+	position: absolute;
+	top: -400px;
+	transition: top 1s ease;
+}
+
+.topbar a
+{
+	margin: auto;
+	color: #f2f2f2;
+	background-color: #40403d;
+	text-align: center;
+	padding: 20px 50px 20px 50px;
+	text-decoration: none;
+	font-family: owfont;
+	font-size: 27px;
+	border-style: groove;
+	border-color: gray;
+    border-width: 5px 5px 5px 5px;
+	display: inline;
+}
+
+.topbar a.active
+{
+	background-color: #ffdd45;
+	color: black;
+}
+
+.topbar a:hover
+{
+	background-color: #ffffff;
+	color: black;
+	animation-name: link;
+	animation-duration: 1s;
+	animation-iteration-count: 1;
+	animation-fill-mode: forwards;
+	animation-direction: alternate;
+}
+
+.topbar a.active:hover
+{
+	background-color: #ffdd45;
+	color: black;
+	animation-name: link;
+	animation-duration: 1s;
+	animation-iteration-count: 1;
+	animation-fill-mode: forwards;
+	animation-direction: alternate;
+}
+
+.topbar:hover
+{
+	animation-name: navbar;
+	animation-duration: 1s;
+	animation-iteration-count: 1;
+	animation-fill-mode: forwards;
+
+}
+
+@keyframes navbar
+{
+    0%	 {padding-top: 0px;}
+	75%	 {padding-top: 68px;}
+    100% {padding-top: 64px;}
+}
+
+@keyframes navbarup
+{
+	0%	 {padding-top: 64px;}
+	100% {padding-top: 0px;}
+}
+
+@keyframes link
+{
+    0%   {padding-top: 20px; padding-bottom: 20px;}
+    100% {padding-top: 24px; padding-bottom: 24px;}
+}
+
+.arrow
+{
+	margin: 25px 25% 0px 25%;
+	padding: 0px 0px 5px 0px;
+	display: flex;
+	justify-content: center;
+}
+
+.bigtitle
+{
+	font-size: 100px;
+	font-family: owfont;
+	letter-spacing: 0px;
+	left: 20%;
+	top: -40px;
+	color: #F18805;
+	position: absolute;
+}
+
+.bigtitle h1
+{
+	text-align: center;
+}
+
+.boxmiddle
+{
+	font-family: owfont;
+	left: 26%;
+	top: 35%;
+	width: 40%;
+	height: 30%;
+	background-color: #42413f;
+	border:8px solid #F18805; 
+	border-radius:10px;
+	position: absolute;
+}
+
+.boxleft
+{
+	font-family: owfont;
+	left: 1%;
+	top: 20%;
+	width: 16%;
+	height: 45%;
+	background-color: #42413f;
+	border:8px solid #F18805; 
+	border-radius:10px;
+	position: absolute;
+}
+
+.boxbottomleft
+{
+	font-family: owfont;
+	left: 1%;
+	top: 68%;
+	width: 16%;
+	height: 22%;
+	background-color: #42413f;
+	border:8px solid #F18805; 
+	border-radius:10px;
+	position: absolute;
+}
+
+.boxright
+{
+	font-family: owfont;
+	left: 68%;
+	top: 20%;
+	width: 30%;
+	height: 50%;
+	background-color: #42413f;
+	border:8px solid #F18805; 
+	border-radius:10px;
+	position: absolute;
+}
+
+.boxbottom
+{
+	font-family: owfont;
+	left: 26%;
+	top: 68%;
+	width: 40%;
+	height: 25%;
+	background-color: #42413f;
+	border:8px solid #F18805; 
+	border-radius:10px;
+	position: absolute;
+}
+
+.boxtitle
+{
+	color: #FFFFFF;
+	font-size: 55px;
+	position: absolute;
+	left: 2%;
+	top: 5%;
+	margin: auto;
+	letter-spacing: 2px;
+}
+
+.boxcontent
+{
+	font-family: verdana;
+	color: #FFFFFF;
+	font-size: 20px;
+	position: absolute;
+	left: 2%;
+	top: 28%;
+	margin: auto;
+	letter-spacing: 0px;
+}
+
+.stattitle
+{
+	color: #FFFFFF;
+	position: absolute;
+	margin: auto;
+	left: 2%;
+	top: 20%;
+	font-family: owfont;
+	font-size: 30px;
+	letter-spacing: 0px;
+}
+
+.stattitle em
+{
+	color: #FFFFFF;
+	font-family: owfontit;
+	font-size: 25px;
+	letter-spacing: 0px;
+}
+
+.statcontent
+{
+	color: #FFFFFF;
+	position: absolute;
+	margin: auto;
+	left: 26%;
+	top: 21%;
+	font-family: owfontit;
+	font-size: 25px;
+	letter-spacing: 0px;
+}
+
+#junkgif
+{
+	position: absolute;
+	opacity: 1;
+	top: -225px;
+	left: -55px;
+	z-index: 1;
+}
+
+#junkgifactive
+{
+	position: absolute;
+	opacity: 0;
+	top: -225px;
+	left: -55px;
+	z-index: 0;
+}
+
+.junkgif:hover
+{
+	opacity: 0;
+}
+
+.junkgif:hover #junkgifactive
+{
+	visibility: shown;
+}
+
+#junkjumper
+{
+	position: absolute;
+	top: 76%;
+	width: 15%;
+	left: 43%;
+	transition: top 1s cubic-bezier(.27,1.04,.81,.97);
+	z-index: 1;
+	opacity: 1;
+	cursor: pointer;
+}
+
+#junkjumpermine
+{
+	position: absolute;
+	top: 76%;
+	width: 12%;
+	left: 44%;
+	z-index: 0;
+	opacity: 0;
+}

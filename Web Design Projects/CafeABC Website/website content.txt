@@ -1,0 +1,102 @@
+Home Page (“index.html”):
+	WELCOME TO cafeABC
+	Back to the BASICS: good PEOPLE, good COFFEE, and good VIBES.
+
+Menu (“menu.html”):
+	MENU	
+
+	ESPRESSO
+	Iced or Hot
+
+	~LATTE
+	~Espresso with textured milk.
+
+	MOCHA
+	Espresso, textured milk, and chocolate sauce.
+
+	CAPPUCCINO
+	Espresso with densely textured milk.
+
+	AMERICANO
+	Espresso and hot water.
+
+	ESPRESSO
+	A traditional and concentrated double shot of our espresso blend.
+
+	FLAVOR SHOTS
+	Sugar syrup enhanced with natural flavors.
+
+	MILK SUBSTITUTES: SOY, ALMOND, COCONUT
+	Dairy free milk options, specifically created for baristas.
+
+
+	~BREWED COFFEE
+
+	~BREWED COFFEE
+	~Roasted daily and brewed hourly for the freshest cup of coffee possible.
+
+
+	~COLD PRESS
+
+	~COLD PRESS
+	~Slow-brewed for 24 hours, this unique cold press coffee is bold, smooth, and robustly caffeinated.
+
+	~VANILLA ICED NIRVANA
+	~Cold Press Coffee paired with vanilla syrup and finished with half and half.
+
+	~CHOCOLATE STEAMED NIRVANA
+	~Cold Press Coffee steamed with half and half, and finished with chocolate syrup and chocolate sauce.
+
+
+
+	~TEA AND CHOCOLATE
+
+	~ICED LOOSE LEAF TEA
+	~Our hand-packed loose leaf tea selections, steeped with filtered water and poured over ice.
+
+	~HOT LOOSE LEAF TEA
+	~Our hand-packed loose leaf tea selections, steeped with hot filtered water.
+
+	~ICED CHAI LATTE
+	~Our custom spicy and smooth chai tea blend prepared with your choice of milk and poured over ice.
+
+	~HOT CHAI LATTE
+	~Our custom spicy and smooth chai tea blend prepared with your choice of steamed milk.
+
+	~HOT CHOCOLATE
+	~Textured and steamed milk with rich chocolate sauce.
+
+Contact (“contact.html”):
+	MISSION
+	Here at cafeABC we get back to the BASICS.
+	It is our purpose to provide good PEOPLE with a calm environment where they can enjoy good COFFEE and good VIBES.
+	Whether it is an early morning, lunch meeting or mid-day pick-me-up, you can count on us, because we count on you.
+	We strive to provide our customers fresh cofee with excellent service. Our committment is to our customers, employees, the environment and our community.
+
+	ADDRESS
+	123 Jackson St.
+	Cincinnati, OH 45251
+
+	Tel (513) 555-4321
+
+	HOURS
+	Monday 
+	5:00 AM - 8:00 PM
+
+	Tuesday
+	5:00 AM - 8:00 PM
+
+	Wednesday	
+	5:00 AM - 8:00 PM
+
+	Thursday	
+	5:00 AM - 8:00 PM
+
+	Friday	
+	5:00 AM - 9:00 PM
+
+	Saturday	
+	7:00 AM - 6:00 PM
+
+	Sunday	
+	7:00 AM - 6:00 PM

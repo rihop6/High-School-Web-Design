@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Stats</title>
+	
+	<link rel="stylesheet" type="text/css" href="mystyle.css">
+</head>
+
+<body>
+<div>
+	<!-- Navigation Bar -->
+	<div onmouseover="revealNav()" onmouseout="hideNav()" class="topbar">
+		<div id="links">
+		
+			<a href="index.html">About</a>
+			<a class="active" href="page2.html" style="margin-left:10%; margin-right:10%;">Stats</a>
+			<a href="page3.html">Highlights</a>
+			
+		</div>
+		
+		<div class="arrow"><img src="downarrow.png" alt="arrow" width="80px" height="10px"/></div>
+	</div>
+	
+	<!-- Main Title -->
+	<div class="bigtitle" style="font-size: 85px; top:-20px;">
+		<h1>S<br>T<br>A<br>T<br>S</h1>
+	</div>
+	
+	<!-- Center box that holds main statistics -->
+	<div class="boxmiddle" style="height: 49%">
+		<img src="allstats.png" alt="" style="width:100%;"/>
+	</div>
+	
+	<!-- Box on the right that holds statistics for Junkrat during all competetive seasons -->
+	<div class="boxright">
+		<p class="boxtitle" style="left: 5%;">Junkrat Competetive Stats</p>
+		<p class="stattitle">Games Played- <em>172</em></p>
+		<p class="stattitle" style="top:30%;">Games Lost- <em>68</em></p>
+		<p class="stattitle" style="top:40%;">Games Won- <em>101</em></p>
+		<p class="stattitle" style="top:50%;">Games Tied- <em>3</em></p>
+		<p class="stattitle" style="top:60%;">Win Percentage- <em>60%</em></p>
+		<p class="stattitle" style="top:70%;">Gold Medals- <em>241</em></p>
+		<p class="stattitle" style="top:80%;">Cards- <em>85</em></p>
+		<p class="stattitle" style="top:90%;">Time Played- <em>33 Hours</em></p>
+		
+		<p class="stattitle" style="left:40%;">Avg Elims Per 10 Min- <em>21.43</em></p>
+		<p class="stattitle" style="top:30%; left:40%;">Avg Deaths Per 10 Min- <em>8.98</em></p>
+		<p class="stattitle" style="top:40%; left:40%;">Avg Dmg Per 10 Min- <em>15,620</em></p>
+		<p class="stattitle" style="top:50%; left:40%;">Avg Barrier Dmg Per 10 Min- <em>5,467</em></p>
+		<p class="stattitle" style="top:60%; left:40%;">Avg Hero Dmg Per 10 Min- <em>9,942</em></p>
+		<p class="stattitle" style="top:70%; left:40%;">Avg Conc Mine Kills Per 10 Min- <em>6.18</em></p>
+		<p class="stattitle" style="top:80%; left:40%;">Avg Enemies Trapped Per 10 Min- <em>6.63</em></p>
+		<p class="stattitle" style="top:90%; left:40%;">Avg Riptire Kills Per 10 Min- <em>4.40</em></p>
+		
+	</div>
+	
+	<!-- Box on the left that holds total statistics for junkrat in all modes -->
+	<div class="boxleft">
+		<p class="boxtitle" style="font-size:40px; letter-spacing:0px;">All Modes Totals</p>
+		<p class="stattitle">Games Won- <em>275</em></p>
+		<p class="stattitle" style="top:30%;">Damage- <em>5,608,878</em></p>
+		<p class="stattitle" style="top:40%;">Eliminations- <em>10,093</em></p>
+		<p class="stattitle" style="top:50%;">Enemies Trapped- <em>2,803</em></p>
+		<p class="stattitle" style="top:60%;">Riptire Kills- <em>1,775</em></p>
+		<p class="stattitle" style="top:70%;">Medals- <em>1,519</em></p>
+		<p class="stattitle" style="top:80%;">Deaths- <em>4,608</em></p>
+		<p class="stattitle" style="top:90%;">Multikills- <em>120</em></p>
+	</div>
+	
+	<!-- Box with general statistics, such as level, ranks, and endorsements, as well as a link to the player profile page -->
+	<div class="boxbottomleft">
+		<a href="https://playoverwatch.com/en-us/career/pc/Ghub-11397"><img src="playertag.png" alt="Player Tag" style="width:100%;"/></a>
+		<img src="bestsr.png" alt="bestsr" style="width:45%;"/>
+		<img src="currentsr.png" alt="currentsr" style="width:45%;"/>
+		<img src="endorsement.png" alt="Endorsement Level" style="width:25%; margin-left:32%;"/>
+	</div>
+	
+</div>
+<!-- Scripts Section:
+revealNav reveals the navigation options on hover
+hideNav hides the navigation options on unhover
+ -->
+<script>
+	function revealNav()
+	{
+		document.getElementById("links").style.top = "0px";
+	}
+	
+	function hideNav()
+	{
+		document.getElementById("links").style.top = "-100px";
+	}
+</script>
+</body>
+
+</html>

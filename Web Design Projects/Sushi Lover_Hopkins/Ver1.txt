@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>
+		Sushi Lover Blog
+	</title>
+	<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+	<style>
+		h1 { font-family: helvetica; }
+		h3 { font-family: helvetica; }
+		p { font-family: verdana; color: #000000; }
+		#review 
+		{ 
+			color: #000000;
+			background: #FFFFFF;
+			margin-left:25%;
+			margin-right:25%;
+			margin-top:200px;
+			margin-bottom:40px;
+			padding-left:15px;
+			padding-right:15px;
+			border:4px solid #FFFFFF;
+			border-radius:10px;
+		}
+	</style>
+</head>
+
+<body>
+	<div width="100%" height="5%" class="w3-bar" style="background-color:#E59900; padding-bottom:5%"></div>
+	<div style="background-color:#FFFFFF; position:sticky; top:17%; z-index:-1;">
+		<h1 style="text-align:center; margin-top:40px;">Sushi Lover Blog</h1>
+		<img src="sushiloverlogo.png" alt="logo" width="25%" height="25%" style="display:block; margin:auto; padding:15px; position:sticky; top:25%; z-index:-1;"/>
+	</div>
+	
+	<div width="100%" height="100%" class="w3-bar" style="background-color:#E59900; padding-top:5%; margin-top:80px; padding-bottom:100%;">
+		<div id="review">
+			<h3>California Roll $7</h3>
+			<img src="3-stars.jpg" alt="3 out of 5 stars" width="30%"/>
+			<p>This California Roll from Bento House was pretty mediocre. I like to try California Rolls from every restaurant because it seems to be the “gateway to sushi.”
+			 So many restaurants spend time on their special rolls and do not develop their California Rolls. Even though this is a cooked sushi roll it isn’t masked by any special sauces or garnishes. 
+			 You can definitely tell when the veggies aren’t the freshest or if the sushi rice is made properly. 
+			 This one I had was pretty telling. The avocado wasn’t as fresh and the cucumber wasn’t sliced properly so every piece had a different experience, in a bad way. 
+			 Overall, I still finished the roll and I am willing to try some of the specialty rolls.</p>
+		</div>
+		<img src="cali.png" alt="rolls" width="15%" style="display:block; margin:auto;"/>
+		
+		<div id="review">
+			<h3>Dragon Roll $14</h3>
+			<img src="4-stars.jpg" alt="5 out of 5 stars" width="30%"/>
+			<p>This Dragon Roll from Sushi Shack was better than I have had. I often like to go to sushi places during the week to really test how fresh their ingredients actually are. 
+			To my delight the avocado wasn’t brown and pretty fresh. I liked the texture of the sushi rolls and the portion was more than enough. 
+			Sometimes other restaurants like to make the portions smaller at this price range but I would even say 2 Dragon rolls would be enough to feed 3 people as an appetizer. 
+			The Shrimp Tempura on the inside was still crisp and not soggy like some places. The roll landed 1 star short because I just think it had a little too much spicy mayo and it took away from the fresh avocado. 
+			The salmon roe on the top was a nice touch as well. </p>
+		</div>
+		<img src="dragon.jpg" alt="rolls" width="15%" style="display:block; margin:auto;"/>
+		
+		<div id="review">
+			<h3>Veggie Roll $4</h3>
+			<img src="5-stars.jpg" alt="5 out of 5 stars" width="30%"/>
+			<p>This one is for all the people living the veggie life! The Veggie Roll from Maki Palace did not disappoint. The misconception about sushi is that it has to contain fish either cooked or raw. 
+			In actuality sushi describes the cold, cooked, vinegar-flavored rice. I find it important to try the veggie rolls at places to test the freshness of their ingredients and the consistency of the rice. 
+			It is very easy to mask old ingredients with sauces and decoration. This roll had the perfect combination of texture and flavor. 
+			No bells n whistles, this veggie roll stuck to the basics and highlighted the ingredients for what they are – delicious!</p>
+		</div>
+		<img src="veg.png" alt="rolls" width="15%" style="display:block; margin:auto;"/>
+		
+	</div>
+</body>
+
+</html>

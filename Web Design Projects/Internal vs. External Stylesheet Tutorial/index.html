@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>
+		Internal Stylesheet
+	</title>
+
+	<!--	LINK TO EXTERNAL STYLESHEET	-->
+	<link rel="stylesheet" href="mystyle.css">
+
+	<!--	INTERNAL STYLESHEET	-->
+	<style>
+		#localbox
+		{
+			left: 25%;
+			top: 40%;
+			width: 40%;
+			height: 30%;
+			background-color: gray;
+			border: 15px solid cyan;
+			position: absolute;
+			font-size: 85px;
+		}
+	</style>
+</head>
+
+<body>
+	
+	<div id="globalbox">
+		<p>External Sheet (global)</p>
+	</div>
+
+	<div id="localbox">
+		<p>Internal Sheet (local)</p>
+	</div>
+
+	<a href="nointernal.html" id="link">No Internal Stylesheet</a>
+
+</body>
+
+</html>

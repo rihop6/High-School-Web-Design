@@ -1,0 +1,96 @@
+body
+{
+  margin: auto;
+  background-color: #F09D51;
+}
+
+.text
+{
+  font-family: arial;
+  margin-bottom: 0;
+}
+
+.largeheader
+{
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.smallheader
+{
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.centered
+{
+  margin-left: 50%;
+  transform: translate(-50%);
+}
+
+.smalltopgap
+{
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
+.topgap
+{
+  margin-top: 100px;
+  margin-bottom: 0;
+}
+
+.largebottomgap
+{
+  margin-bottom: 100px;
+}
+
+.paragraph
+{
+  font-size: 16px;
+}
+
+.navbar
+{
+  position: relative;
+  margin: 0;
+  height: 150px;
+  width: 100%;
+  background-color: #EE6544;
+}
+
+.linkbox
+{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+}
+
+.linkbox a
+{
+  text-decoration: none;
+  font-family: arial;
+  font-size: 200%;
+  font-weight: bold;
+  border: solid black 3px;
+  color: black;
+  padding: 5%;
+  background-color: #ffad05;
+}
+
+.linkbox a:hover
+{
+  color: grey;
+}
+
+.foodimage
+{
+  width: 100%;
+  max-width: 500px;
+  border: solid #F09D51 5px;
+  border-radius: 50%;
+  margin-left: 50%;
+  transform: translate(-50%, 10%);
+}

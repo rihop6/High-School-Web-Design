@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Home</title>
+	<link rel="stylesheet" type="text/css" href="mystyle.css">
+</head>
+
+<body class="menubod">
+	<div id="pagesweepcenter" class="pagesweep center">
+	</div>
+
+	<div id="tint" class="tinted">
+	</div>
+
+	<div id="pagesweepleft" class="pagesweep left">
+	</div>
+
+	<div id="pagesweepright" class="pagesweep right">
+	</div>
+
+	<div id="nextpageright" class="nextpageright" onclick="sweep(true, 1)" onmouseover="showNavRight()" onmouseout="hideNavRight()">
+		<p id="menutext"><b>Contact Us</b></p>
+		<a><img src="nextpage.png" alt="Next Page Button";/></a>
+	</div>
+
+	<div id="nextpageleft" class="nextpageleft" onclick="sweep(false, 0)" onmouseover="showNavLeft()" onmouseout="hideNavLeft()">
+		<p id="contacttext"><b>Home</b></p>
+		<a><img src="nextpage.png" alt="Next Page Button" style="transform: scaleX(-1);"/></a>
+	</div>
+
+	<div class="listItem">
+		<button class="moreMenu" onclick="toggleMenu(true)">More Drinks</button>
+		<div class="background">
+			<img style="width:94%; left: 3%;" src="menu1.png" alt="main background"/>
+			<div id="cup" class="backelement" style="top: 27.768%;" onmouseover="cupHighlight(0)" onmouseout="cupReset()">
+				<img style="width: 450px; left: 180px; top: 170px;" src="menu1Cup1.png" alt="cup"/>
+				<span class="tooltip" style="right: -400px; top: 30%;">VANILLA ICED NIRVANA</br>Cold Press Coffee paired with vanilla syrup and finished with half and half.</span>
+			</div>
+
+			<div id="cup" class="backelement" style="top: 43.5%; left: 620px;" onmouseover="cupHighlight(1)" onmouseout="cupReset()">
+				<img style="width: 350px;" src="menu1Cup2.png" alt="cup"/>
+				<span class="tooltip">BREWED COFFEE</br>Roasted daily and brewed hourly for the freshest cup of coffee possible.</span>
+			</div>
+
+			<div id="cup" class="backelement" style="top: 52%; left: 965px;" onmouseover="cupHighlight(2)" onmouseout="cupReset()">
+				<img style="width: 350px;" src="menu1Cup3.png" alt="cup"/>
+				<span class="tooltip">HOT CHOCOLATE</br>Textured and steamed milk with rich chocolate sauce.</span>
+			</div>
+
+			<div id="cup" class="backelement" style="top: 42%; left: 1300px;" onmouseover="cupHighlight(3)" onmouseout="cupReset()">
+				<img style="width: 440px;" src="menu1Cup4.png" alt="cup"/>
+				<span class="tooltip" style="right: 0; top: 0%;">LATTE</br>Espresso with textured milk.</span>
+			</div>
+		</div>
+	</div>
+
+	<div class="listItem" style="width: 100%; top: 120%; transition: top 2s ease;">
+		<button class="moreMenu" onclick="toggleMenu(false)" style="top: 100px;">Back To Specials</button>
+		<div class="background">
+			<img style="width: 100%;" src="menu2.jpg" />
+
+			<div class="opentimes" style="top: 120px; left: 280px;">
+				<h1>ESPRESSO</h1>
+				<p>Iced or Hot</p>
+
+				<h1>MOCHA</h1>
+				<p>Espresso, textured milk, and chocolate sauce.</p>
+
+				<h1>CAPPUCCINO</h1>
+				<p>Espresso with densely textured milk.</p>
+
+				<h1>AMERICANO</h1>
+				<p>Espresso and hot water.</p>
+
+				<h1>ESPRESSO</h1>
+				<p>A traditional and concentrated double shot of our espresso blend.</p>
+
+				<h1>FLAVOR SHOTS</h1>
+				<p>Sugar syrup enhanced with natural flavors.</p>
+
+				<h1 style="font-size: 12px; font-family: courier;">MILK SUBSTITUTES: SOY, ALMOND, COCONUT</h1>
+				<p style="font-size: 12px; font-family: courier;">Dairy free milk options, specifically created for baristas.</p>
+			</div>
+
+			<div class="opentimes" style="left: 44%; top: 380px; height: 55%;">
+				<p><b>COLD PRESS</b></p>
+
+				<h1>COLD PRESS</h1>
+				<p>Slow-brewed for 24 hours, this unique cold press coffee is bold, smooth, and robustly caffeinated.</p>
+
+				<h1>CHOCOLATE STEAMED NIRVANA</h1>
+				<p>Cold Press Coffee steamed with half and half, and finished with chocolate syrup and chocolate sauce.</p>
+			</div>
+
+			<div class="opentimes" style="top: 120px;">
+				<p><b>TEA</b></p>
+
+				<h1>Iced Loose Leaf Tea</h1>
+				<p>Our hand-packed loose leaf tea selections, steeped with filtered water and poured over ice.</p>
+
+				<h1>HOT LOOSE LEAF TEA</h1>
+				<p>Our hand-packed loose leaf tea selections, steeped with hot filtered water.</p>
+
+				<h1>ICED CHAI LATTE</h1>
+				<p>Our custom spicy and smooth chai tea blend prepared with your choice of milk and poured over ice.</p>
+
+				<h1>HOT CHAI LATTE</h1>
+				<p>Our custom spicy and smooth chai tea blend prepared with your choice of steamed milk.</p>
+			</div>
+		</div>
+	</div>
+
+<script src="myscript.js"></script>
+</body>
+
+</html>
+
+<!-- https://www.w3schools.com/w3css/w3css_slideshow.asp -->
+<!-- https://stackoverflow.com/questions/21564447/how-to-make-it-so-that-hovering-over-transparency-in-a-png-doesnt-count-as-hove -->
+<!-- https://www.smashingmagazine.com/2009/09/the-z-index-css-property-a-comprehensive-look/ -->

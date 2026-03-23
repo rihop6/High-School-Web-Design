@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>About</title>
+	
+	<link rel="stylesheet" type="text/css" href="mystyle.css">
+</head>
+
+<body>
+<!-- Div that holds the entire webpage -->
+<div>
+	<!-- Navigation Bar -->
+	<div onmouseover="revealNav()" onmouseout="hideNav()" class="topbar">
+		<div id="links">
+		
+			<a class="active" href="index.html">About</a>
+			<a href="page2.html" style="margin-left:10%; margin-right:10%;">Stats</a>
+			<a href="page3.html">Highlights</a>
+			
+		</div>
+		
+		<div class="arrow"><img src="downarrow.png" alt="arrow" width="80px" height="10px"/></div>
+	</div>
+	
+	<!-- Main Title -->
+	<div class="bigtitle">
+		<h1>G<br>H<br>U<br>B</h1>
+	</div>
+	
+	<!-- Box in the middle. Contains basic "About" content with a decorative gif that plays on hover. -->
+	<div class="boxmiddle">
+		<img src="junkyellbase.png" alt="Pixel Junkrat" id="junkgif" onmouseover="gifStart()" onmouseout="gifEnd()"/>
+		<img src="junkyell.gif" alt="Pixel Junkrat" id="junkgifactive"/>
+		
+		<p class="boxtitle">ABOUT ME</p>
+		<p class="boxcontent">I am a Junkrat main who is a part of a team called Gimmick. I've been playing Overwatch for a little over a year now. 
+		I have 204 hours logged with 71 of those hours on Junkrat. I started out in low gold and slowly climbed my way up to high platinum over the 
+		seasons, and am now well on my way to diamond rank. I'm a Junkrat maniac, he is by far my best hero to play as and I also enjoy playing him the most.
+		When I'm not playing Junkrat, I usually play support and, rarely, off-tank.</p>
+	</div>
+	
+	<!-- Favorites box. Shows favorite map with favorite skin equipped. -->
+	<div class="boxright">
+		<img class="boxcontent" src="anubis.jpg" alt="Anubis" style="width:95%; top:3%; left:1%; right:1%;"/>
+		<p class="boxtitle" style="font-size:40px; top:73%;">Favorite Map: Temple of Anubis</p>
+		<p class="boxtitle" style="font-size:40px; top:87%;">Favorite Skin: Beachrat</p>
+	</div>
+	
+	<!-- Box that lists other heroes played -->
+	<div class="boxleft">
+		<p class="boxtitle">OTHER HEROES</p>
+		<p class="boxcontent" style="font-family:owfontit; font-size:35px;">SUPPORTS</p>
+		<img src="anaspray.png" alt="Ana" class="boxcontent" style="width:33%; top:38%;"/>
+		<img src="brigspray.png" alt="Brigitte" class="boxcontent" style="width:33%; top:38%; left:33%;"/>
+		<img src="mercyspray.png" alt="Mercy" class="boxcontent" style="width:33%; top:36%; left:66%;"/>
+		<p class="boxcontent" style="top:62%; font-family:owfontit; font-size:35px;">TANKS</p>
+		<img src="hammondspray.png" alt="Hammond" class="boxcontent" style="width:30%; top:70%;"/>
+		<img src="winstonspray.png" alt="Winston" class="boxcontent" style="width:48%; top:70%; left:40%;"/>
+	</div>
+	
+	<!-- Contact section with contact information -->
+	<div class="boxbottomleft">
+		<p class="boxtitle">Contact Me</p>
+		<img src="blizzard.png" alt="Battle.net Logo" class="boxcontent" style="width:20%; top:33%;"/>
+		<p class="boxcontent" style="top:40%; left:25%; font-family:owfontit; font-size:40px; letter-spacing:2px;">Ghub#11397</p>
+		<img src="discord.png" alt="Discord Logo" class="boxcontent" style="width:20%; top:65%;"/>
+		<p class="boxcontent" style="top:70%; left:25%; font-family:owfontit; font-size:40px; letter-spacing:2px;">Ghub#6448</p>
+	</div>
+	
+	
+	<!-- Information about the team's  -->
+	<div class="boxbottom">
+		<p class="boxtitle">Gimmick Overwatch</p>
+		<img src="gimmick.png" style="width:12%; position:absolute; left:70%;"/>
+		<p class="boxcontent" style="top:35%;">I play on a team called Gimmick Overwatch. We frequently scrim against other teams and teams within our own organization. Other teams in our organization
+		include IlluZion (the main team), Mirage, and Deception. The players on our team include Ghub, Dave, ZSaur, Kaedama, EnderZ, and our 6th player is often either Air or MooreOrLess </p>
+	</div>
+	
+</div>
+
+<!-- Scripts Section:
+revealNav reveals the navigation options on hover
+hideNav hides the navigation options on unhover
+
+gifStart will start the decorative gif on hover
+gifEnd will hide the decorative gif on unhover
+ -->
+<script>
+	function revealNav()
+	{
+		document.getElementById("links").style.top = "0px";
+	}
+	
+	function hideNav()
+	{
+		document.getElementById("links").style.top = "-100px";
+	}
+	
+	function gifStart()
+	{
+		document.getElementById("junkgif").style.opacity = 0;
+		document.getElementById("junkgifactive").style.opacity = 1;
+	}
+	
+	function gifEnd()
+	{
+		document.getElementById("junkgif").style.opacity = 1;
+		document.getElementById("junkgifactive").style.opacity = 0;
+	}
+</script>
+</body>
+
+</html>
